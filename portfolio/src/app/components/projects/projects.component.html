@@ -1,0 +1,11 @@
+<section class="project-container">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="card" *ngFor="let p of projects">
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.desc }}</p>
+      <a class="button" href="#">Live Demo</a>
+      <a class="button" href="#">View Code</a>
+    </div>
+  </div>
+</section>

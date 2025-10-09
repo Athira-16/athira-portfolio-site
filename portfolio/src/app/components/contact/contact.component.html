@@ -1,0 +1,19 @@
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Have a project or opportunity in mind? Send me a message!</p>
+
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <label for="name">Name</label>
+    <input id="name" formControlName="name" placeholder="Your Name">
+
+    <label for="email">Email</label>
+    <input id="email" formControlName="email" placeholder="Your Email">
+
+    <label for="message">Message</label>
+    <textarea id="message" formControlName="message" rows="5" placeholder="Your Message"></textarea>
+
+    <button class="button" type="submit">Send Message</button>
+  </form>
+
+  <div id="form-toast" class="toast" [class.show]="toastVisible">Thank you! Your message has been sent.</div>
+</section>

@@ -1,0 +1,6 @@
+.hi{ margin:0; color: antiquewhite; font-weight: lighter; }
+.name{ margin:0; color: antiquewhite; font-size:40px; }
+.role{ margin:0; font-weight:lighter; color: rgb(9,202,236); }
+.my-des-card{ color: antiquewhite; }
+.button{ border-radius:8px; background-color:wheat; border:0.1em solid; padding:5px 8px; color:black; text-decoration:none; font-size:12px; }
+.button-container{ display:flex; justify-content:center; gap:15px; margin-top:20px; }

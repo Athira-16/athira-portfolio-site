@@ -1,0 +1,5 @@
+.about-container{ background:white; display:flex; align-items:center; gap:20px; padding:20px; }
+.img-block{ flex:0 0 30%; }
+.img-block img{ width:80%; height:auto; border-radius:100px; display:block; }
+.about-block{ flex:1; }
+@media (max-width:1024px){ .about-container{ flex-direction:column; text-align:center; } .img-block img{ width:50%; margin:0 auto; } }

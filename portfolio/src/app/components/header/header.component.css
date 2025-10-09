@@ -1,0 +1,14 @@
+.navbar{
+  width:70%;
+  padding-left: 65%;
+}
+.a{
+  text-decoration: none;
+  color: antiquewhite;
+  font-weight: lighter;
+  padding: 2px;
+  font-size: 10px;
+}
+@media (max-width:1024px){
+  .navbar{ width:100%; padding-left:0; text-align:center; }
+}

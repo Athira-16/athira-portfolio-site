@@ -1,0 +1,5 @@
+.project-container{ padding:20px; }
+.projects-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+.card{ background:white; border:1px solid #ddd; padding:20px; border-radius:6px; text-align:center; transition:transform .3s; }
+.card:hover{ transform:translateY(-5px); }
+.card .button{ background-color:#15685f; color:antiquewhite; text-decoration:none; padding:8px 10px; display:inline-block; margin:6px; border-radius:6px; }
