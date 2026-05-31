@@ -4,8 +4,8 @@
     <div class="card" *ngFor="let p of projects">
       <h3>{{ p.title }}</h3>
       <p>{{ p.desc }}</p>
-      <a class="button" href="#">Live Demo</a>
-      <a class="button" href="#">View Code</a>
+      <a class="button" href="{{ p.link }}" target="_blank">Live Demo</a>
+      <a class="button" href="{{ p.github }}" target="_blank">View Code</a>
     </div>
   </div>
 </section>
