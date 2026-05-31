@@ -23,7 +23,7 @@ export class ProjectsComponent implements OnInit {
     {
       title: 'Personal Portfolio Website',
       desc: 'Designed and developed a modern, responsive portfolio website using Angular to showcase my professional experience, technical skills, projects, and achievements. Implemented a clean and intuitive user interface with a focus on performance, accessibility, and user experience. Deployed the application on Vercel for reliable hosting and seamless access across devices.',
-      link: 'https://athira-portfolio.vercel.app/',
+      link: 'https://athira-portfolio-site.vercel.app/',
       github: 'https://github.com/Athira-16/athira_portfolio_site',
     },
   ];
