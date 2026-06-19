@@ -10,7 +10,7 @@ export class ProjectsComponent implements OnInit {
     {
       title: 'TaskFlow – Full-Stack Project Management Application',
       desc: 'Developed a full-stack project management platform that enables users to create, manage, and track projects and tasks efficiently. Built using React.js, Node.js, Express.js, and MongoDB, the application features secure JWT-based authentication, project and task CRUD operations, drag-and-drop Kanban boards for task status management, responsive UI design, and RESTful APIs. Deployed the frontend on Vercel and backend on Render with MongoDB Atlas for cloud database management, ensuring high availability and scalability. This project demonstrates proficiency in full-stack development, modern web technologies, and best practices in software engineering.',
-      link: 'https://taskflow-frontend.vercel.app/',
+      link: 'https://taskflow-rho-three.vercel.app/',
       github: 'https://github.com/Athira-16/taskflow',
     },
     {
